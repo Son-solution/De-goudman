@@ -1,0 +1,21 @@
+/** Permanente (301) doorverwijzingen van oude naar nieuwe adressen. Zie docs/redirect-map.md. */
+export const redirects: { from: string; to: string; why: string }[] = [
+  { from: "/home-nieuw", to: "/", why: "Niet-gelinkte conceptversie van de homepage" },
+  { from: "/home", to: "/", why: "Bestaande WordPress-redirect" },
+  { from: "/goud-verkopen-in-emmen-de-goudman-betrouwbare-goudinkoop", to: "/goud/", why: "Oude goudpagina, nog zichtbaar in zoekmachines" },
+  { from: "/de", to: "/", why: "Vervallen Duitse startpagina" },
+  { from: "/de/startseite", to: "/", why: "Vervallen Duitse pagina" },
+  { from: "/de/home-deutsch", to: "/", why: "Vervallen Duitse pagina" },
+  { from: "/de/gold-verkaufen", to: "/goud/", why: "Vervallen Duitse pagina" },
+  { from: "/de/silber-verkaufen", to: "/zilver/", why: "Vervallen Duitse pagina" },
+  { from: "/de/diamanten-verkaufen", to: "/diamanten/", why: "Vervallen Duitse pagina" },
+  { from: "/de/verkaufen", to: "/edelmetalen-verkopen/", why: "Vervallen Duitse pagina" },
+  { from: "/de/ueber-uns", to: "/over-ons/", why: "Vervallen Duitse pagina" },
+  { from: "/de/standort", to: "/locatie/", why: "Vervallen Duitse pagina" },
+  { from: "/de/:path*", to: "/", why: "Overige Duitse adressen" },
+  { from: "/feed", to: "/kennisbank/", why: "WordPress-feed" },
+  { from: "/comments/feed", to: "/kennisbank/", why: "WordPress-feed" },
+  { from: "/goud-verkopen-emmen", to: "/locatie/emmen/", why: "Zelfde zoekintentie als de vestigingspagina" },
+  { from: "/goud-verkopen-coevorden", to: "/locatie/coevorden/", why: "Zelfde zoekintentie als de vestigingspagina" },
+  { from: "/privacybeleid", to: "/privacyverklaring/", why: "Naam die in het oude menu werd gebruikt" },
+];
