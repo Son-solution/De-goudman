@@ -1,3 +1,4 @@
+import { moreCities } from "./cities-more";
 import type { City } from "./types";
 
 const E = "Emmen en omgeving" as const;
@@ -7,7 +8,7 @@ const C = "Coevorden en omgeving" as const;
  * Plaatspagina's. Elke tekst is apart geschreven. Bronnen voor lokale feiten en vervoer: docs/content-inventory.md.
  * Een nieuwe plaats toevoegen: voeg hier een object toe; route, footer, overzicht en sitemap volgen vanzelf.
  */
-const data: City[] = [
+const first: City[] = [
   {
     slug: "klazienaveen", name: "Klazienaveen", municipality: "Emmen", region: E, nearest: "emmen", geo: [52.7242, 6.9903],
     h1: "Goud verkopen vanuit Klazienaveen",
@@ -431,6 +432,9 @@ const data: City[] = [
     services: ["goud/gouden-sieraden-verkopen", "zilver/zilveren-sieraden-verkopen", "horloges"], nearby: ["hardenberg", "gramsbergen", "hoogeveen"],
   },
 ];
+
+/** Beide reeksen samen: de eerste negentien plaatsen en de uitbreiding uit cities-more.ts. */
+const data: City[] = [...first, ...moreCities];
 
 const POINT = { emmen: [52.785, 6.8976], coevorden: [52.661, 6.7405] } as const;
 
