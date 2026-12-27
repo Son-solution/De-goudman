@@ -10,7 +10,7 @@ import { Faq } from "./Faq";
 import { JsonLd } from "./JsonLd";
 import { Pic } from "./Pic";
 import { Rich } from "./Rich";
-import { Hours, RelatedServices } from "./Sections";
+import { ContactSection, Hours, RelatedServices } from "./Sections";
 
 /** Echte ligging van de plaats ten opzichte van beide adressen, uit de coördinaten. */
 function RouteMap({ c }: { c: CityPage }) {
@@ -98,6 +98,7 @@ export function CityView({ c }: { c: CityPage }) {
 
       <RelatedServices paths={c.services} title={`Wat u vanuit ${c.name} kunt meenemen`} />
       <Faq items={c.faqs} title={`Vragen uit ${c.name}`} />
+      <ContactSection title={`Een vraag vanuit ${c.name}?`} intro={`Laat uw gegevens achter, dan bellen wij u terug. Wij vertellen u ook welk adres vanuit ${c.name} het handigst is. Liever direct iemand spreken? Bel of stuur een bericht via WhatsApp.`} />
 
       <nav className="dark py-16" aria-label="Plaatsen in de buurt" data-ambient>
         <div className="wrap">

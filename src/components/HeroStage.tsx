@@ -79,7 +79,7 @@ export function HeroStage({ slides, sizes = FULL, controls = true }: { slides: S
       </div>
       {controls && (
         <div className="absolute inset-x-0 bottom-0 z-10">
-          <div className="wrap flex items-end gap-4 pb-5 pl-20 lg:pb-8 lg:pl-(--gutter)">
+          <div className="wrap flex items-end gap-4 pb-5 pl-20 pr-20 lg:pb-8 lg:pl-(--gutter) lg:pr-[calc(var(--gutter)+3.5rem)]">
             <div role="group" aria-label="Beelden in de kop" className="ml-auto flex w-full max-w-3xl gap-2 lg:w-[56%] lg:gap-4">
               {slides.map((sl, i) => (
                 <button key={sl.image} type="button" onClick={() => go(i)} aria-label={`Toon beeld: ${sl.label}`} aria-current={i === s.on} className="group min-h-11 flex-1 pt-3 text-left text-[0.95rem]">

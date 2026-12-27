@@ -5,7 +5,7 @@ import { Button } from "@/components/Button";
 import { JsonLd } from "@/components/JsonLd";
 import { Pic } from "@/components/Pic";
 import { Rich } from "@/components/Rich";
-import { ArticleLinks, RelatedServices, Visit } from "@/components/Sections";
+import { ArticleLinks, ContactSection, RelatedServices, Visit } from "@/components/Sections";
 import { articles, getArticle } from "@/content/articles";
 import { images } from "@/content/images";
 import { articleLd, pageMeta } from "@/lib/seo";
@@ -73,6 +73,7 @@ export default async function Page({ params }: Props) {
       <RelatedServices paths={[...x.services, "goud", "zilver", "verzamelingen"].filter((p, i, a) => a.indexOf(p) === i)} title="Hoort bij dit onderwerp" />
       <ArticleLinks slugs={x.related} title="Lees ook" />
       <Visit />
+      <ContactSection title="Een vraag over dit onderwerp?" topic="Andere vraag" />
     </div>
   );
 }

@@ -4,7 +4,7 @@ import { Blocks } from "@/components/Blocks";
 import { CityView } from "@/components/CityView";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
-import { ArticleLinks, RelatedServices, Visit } from "@/components/Sections";
+import { ArticleLinks, ContactSection, RelatedServices, Visit } from "@/components/Sections";
 import { ServiceHero } from "@/components/ServiceHero";
 import { articles } from "@/content/articles";
 import { cities } from "@/content/cities";
@@ -47,6 +47,7 @@ export default async function Page({ params }: Props) {
       <RelatedServices paths={s.related} />
       <Faq items={s.faqs} title={`Vragen over ${s.nav.toLowerCase()}`} />
       <Visit />
+      <ContactSection intro={`Vertel kort wat u wilt laten bekijken. Wij bellen u terug en vertellen hoe het verder gaat. Liever direct iemand spreken? Bel of stuur een bericht via WhatsApp.`} />
       {reading.length > 0 && <ArticleLinks slugs={reading.map((x) => x.slug)} title="Lees verder in de Kennisbank" />}
     </div>
   );
